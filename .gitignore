@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+*.log.*
+backend.log
+backend_run.log
+frontend.log
+gradio.log
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Uploads and outputs
+uploads/*
+!uploads/.gitkeep
+csv_output/*
+!csv_output/.gitkeep
+temp/*
+
+# Google Cloud credentials
+service-account-key.json
+*.json
+!requirements*.txt
+!gemini_config.json
+
+# Gradio
+gradio_pid.txt
+
+# Test files
+test_*.py
+test_*.log
